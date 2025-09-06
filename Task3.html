@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Web Attacks Table</title>
+  <style>
+    body {
+      font-family: Verdana, sans-serif;
+      background-color: #fdfdfd;
+      margin: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #444;
+      padding: 14px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background-color: #222;
+      color: #fff;
+      font-size: 18px;
+      text-transform: uppercase;
+    }
+    tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+    tr:nth-child(odd) {
+      background-color: #ffffff;
+    }
+    img {
+      width: 120px;
+      display: block;
+      margin-top: 10px;
+      border: 1px solid #ccc;
+      padding: 2px;
+      background: #fff;
+    }
+    a {
+      color: #0066cc;
+      font-weight: bold;
+    }
+    .attack-name {
+      font-weight: bold;
+      font-size: 16px;
+      margin-bottom: 6px;
+    }
+    .source {
+      font-size: 12px;
+      color: #666;
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+  <h2>10 Common Web Attacks</h2>
+  <table>
+    <tr>
+      <th>Name</th>
+      <th>Web Attacks</th>
+    </tr>
+
+    <!-- 1 -->
+    <tr>
+      <td>
+        <div class="attack-name">SQL Injection</div>
+        <img src="https://www.imperva.com/learn/wp-content/uploads/sites/13/2019/01/sql-injection.png" alt="SQL Injection">
+        <div class="source">Source: Imperva</div>
+      </td>
+      <td>
+        SQL Injection happens when attackers sneak harmful code into database queries.  
+        This gives them the power to view, change, or even delete sensitive information.  
+        It’s one of the oldest tricks in the book but still very dangerous if input checks are missing. <br>
+        <a href="https://www.imperva.com/learn/application-security/sql-injection-sqli/">Learn more</a>
+      </td>
+    </tr>
+
+    <!-- 2 -->
+    <tr>
+      <td>
+        <div class="attack-name">Cross-Site Scripting (XSS)</div>
+        <img src="https://owasp.org/assets/images/xss.png" alt="XSS Attack">
+        <div class="source">Source: OWASP</div>
+      </td>
+      <td>
+        Cross-Site Scripting, or XSS, lets attackers place malicious scripts into web pages.  
+        When users load the page, the script runs in their browser, stealing cookies or personal data.  
+        Poorly filtered input fields are the main reason this attack works. <br>
+        <a href="https://owasp.org/www-community/attacks/xss/">Learn more</a>
+      </td>
+    </tr>
+
+    <!-- 3 -->
+    <tr>
+      <td>
+        <div class="attack-name">Cross-Site Request Forgery (CSRF)</div>
+        <img src="https://owasp.org/assets/images/csrf.png" alt="CSRF Attack">
+        <div class="source">Source: OWASP</div>
+      </td>
+      <td>
+        CSRF tricks a logged-in user into doing something they didn’t mean to.  
+        For example, clicking a hidden link could change account settings or transfer money.  
+        Because the site trusts the logged-in session, the attack can be very effective. <br>
+        <a href="https://owasp.org/www-community/attacks/csrf">Learn more</a>
+      </td>
+    </tr>
+
+    <!-- 4 -->
+    <tr>
+      <td>
+        <div class="attack-name">Distributed Denial of Service (DDoS)</div>
+        <img src="https://www.cloudflare.com/img/learning/ddos/what-is-a-ddos-attack/ddos-attack.png" alt="DDoS">
+        <div class="source">Source: Cloudflare</div>
+      </td>
+      <td>
+        A DDoS attack overwhelms a website or server with too much traffic.  
+        It often comes from thousands of infected computers working together as a “botnet.”  
+        The goal is simple: make the target so busy that real users can’t access it. <br>
+        <a href="https://www.cloudflare.com/learning/ddos/what-is-a-ddos-attack/">Learn more</a>
+      </td>
+    </tr>
+
+    <!-- 5 -->
+    <tr>
+      <td>
+        <div class="attack-name">Man-in-the-Middle (MITM)</div>
+        <img src="https://www.imperva.com/learn/wp-content/uploads/sites/13/2019/01/man-in-the-middle-attack.png" alt="MITM">
+        <div class="source">Source: Imperva</div>
+      </td>
+      <td>
+        In a Man-in-the-Middle attack, hackers secretly sit between two people or systems.  
+        They can spy on the data being sent, or even change it before it reaches its destination.  
+        This is why using public Wi-Fi without protection is risky. <br>
+        <a href="https://www.imperva.com/learn/application-security/man-in-the-middle-attack-mitm/">Learn more</a>
+      </td>
+    </tr>
+
+    <!-- 6 -->
+    <tr>
+      <td>
+        <div class="attack-name">Phishing</div>
+        <img src="https://www.phishing.org/wp-content/uploads/2017/01/phishing.png" alt="Phishing">
+        <div class="source">Source: Phishing.org</div>
+      </td>
+      <td>
+        Phishing is when attackers pretend to be someone trustworthy, like a bank or a company.  
+        They usually send emails or set up fake websites to trick people into handing over passwords or credit card numbers.  
+        It’s one of the most common ways hackers steal personal information. <br>
+        <a href="https://www.phishing.org/what-is-phishing">Learn more</a>
+      </td>
+    </tr>
+
+    <!-- 7 -->
+    <tr>
+      <td>
+        <div class="attack-name">Ransomware</div>
+        <img src="https://www.kaspersky.com/content/en-global/images/repository/isc/2017-images/ransomware-img-01.png" alt="Ransomware">
+        <div class="source">Source: Kaspersky</div>
+      </td>
+      <td>
+        Ransomware locks up your files by encrypting them and demands money to unlock them.  
+        Victims often see a warning message asking for payment in cryptocurrency.  
+        Even if the ransom is paid, there’s no guarantee the files will be restored. <br>
+        <a href="https://www.kaspersky.com/resource-center/threats/ransomware">Learn more</a>
+      </td>
+    </tr>
+
+    <!-- 8 -->
+    <tr>
+      <td>
+        <div class="attack-name">Directory Traversal</div>
+        <img src="https://owasp.org/assets/images/path-traversal.png" alt="Directory Traversal">
+        <div class="source">Source: OWASP</div>
+      </td>
+      <td>
+        Directory Traversal lets attackers move outside the normal folders of a website.  
+        By typing special characters into a URL, they can reach hidden files like passwords or system configs.  
+        This can expose sensitive information that should never be public. <br>
+        <a href="https://owasp.org/www-community/attacks/Path_Traversal">Learn more</a>
+      </td>
+    </tr>
+
+    <!-- 9 -->
+    <tr>
+      <td>
+        <div class="attack-name">Remote Code Execution (RCE)</div>
+        <img src="https://www.acunetix.com/wp-content/uploads/2019/08/remote-code-execution.png" alt="RCE">
+        <div class="source">Source: Acunetix</div>
+      </td>
+      <td>
+        Remote Code Execution lets attackers run their own programs on someone else’s system.  
+        If successful, they can take full control of the server or device.  
+        This type of attack is especially serious because it gives hackers wide access. <br>
+        <a href="https://www.acunetix.com/blog/articles/remote-code-execution/">Learn more</a>
+      </td>
+    </tr>
+
+    <!-- 10 -->
+    <tr>
+      <td>
+        <div class="attack-name">Brute Force Attack</div>
+        <img src="https://www.acunetix.com/wp-content/uploads/2018/08/brute-force.png" alt="Brute Force">
+        <div class="source">Source: Acunetix</div>
+      </td>
+      <td>
+        A Brute Force attack is like guessing a password by trying every possible combination.  
+        Automated tools make it easy to try thousands of logins per second.  
+        Strong, unique passwords and multi-factor authentication are the best defenses. <br>
+        <a href="https://www.acunetix.com/blog/articles/brute-force-attack/">Learn more</a>
+      </td>
+    </tr>
+
+  </table>
+</body>
+</html>

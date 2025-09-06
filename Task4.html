@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Animal Button Task</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      text-align: center;
+    }
+    .button-group button {
+      padding: 10px 20px;
+      margin: 5px;
+      border: 2px solid #444;
+      background-color: #f2f2f2;
+      cursor: pointer;
+      font-size: 16px;
+      border-radius: 6px;
+    }
+    .button-group button.active {
+      background-color: #4CAF50;
+      color: white;
+      border-color: #4CAF50;
+    }
+    #message, #imageArea {
+      margin-top: 15px;
+    }
+    img {
+      margin-top: 10px;
+      width: 250px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <h2>Animal Button Interaction</h2>
+
+  <!-- Buttons -->
+  <div class="button-group">
+    <button onclick="showAnimal('Cat')">Cat</button>
+    <button onclick="showAnimal('Dog')">Dog</button>
+    <button onclick="showAnimal('Frog')">Frog</button>
+  </div>
+
+  <!-- Text field -->
+  <input type="text" id="textField" readonly style="margin-top:10px; padding:5px; width:200px; text-align:center;">
+
+  <!-- Message area -->
+  <div id="message"></div>
+
+  <!-- Image area -->
+  <div id="imageArea"></div>
+
+  <script>
+    function showAnimal(animal) {
+      // Clear active button highlight
+      document.querySelectorAll(".button-group button").forEach(btn => btn.classList.remove("active"));
+
+      // Highlight clicked button
+      event.target.classList.add("active");
+
+      // Update text field
+      document.getElementById("textField").value = "User clicks " + animal;
+
+      // Update message
+      document.getElementById("message").innerText = animal + " is clicked";
+
+      // Update image with working links
+      let imgSrc = "";
+      if (animal === "Cat") {
+        imgSrc = "https://upload.wikimedia.org/wikipedia/commons/3/3a/Cat03.jpg";
+      } else if (animal === "Dog") {
+        imgSrc = "https://upload.wikimedia.org/wikipedia/commons/6/6e/Golde33443.jpg";
+      } else if (animal === "Frog") {
+        imgSrc = "https://upload.wikimedia.org/wikipedia/commons/8/85/Green_frog.jpg";
+      }
+      document.getElementById("imageArea").innerHTML = "<img src='" + imgSrc + "' alt='" + animal + "'>";
+    }
+  </script>
+
+  <p style="margin-top:30px; font-size:14px;">
+    <strong>Image References:</strong><br>
+    Cat: Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cat03.jpg)<br>
+    Dog: Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Golde33443.jpg)<br>
+    Frog: Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Green_frog.jpg)
+  </p>
+</body>
+</html>
